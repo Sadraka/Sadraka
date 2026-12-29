@@ -1,11 +1,8 @@
 <div align="center">
 
-# Sadra Kabiri
+<img src="assets/header.svg" alt="Sadra Kabiri — Full-Stack Software Engineer" width="100%"/>
 
-### Full-Stack Software Engineer — Web & Android
-
-I build production systems for the Iranian market:
-payments, OTP auth, maps, and offline-first apps.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FF7A1A&center=true&vCenter=true&width=720&lines=Django+%2F+DRF+%C2%B7+React+%2F+Next.js+%C2%B7+Flutter;Payments%2C+OTP+auth%2C+maps%2C+offline-first+apps;Building+Residak%2C+Barget+%26+Sayareh+Denj" alt="Typing intro"/>
 
 [![Website](https://img.shields.io/badge/sadrakabiri.ir-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sadrakabiri.ir)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sadra_kab)
